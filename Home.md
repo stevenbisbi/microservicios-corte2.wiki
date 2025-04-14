@@ -116,27 +116,6 @@ Persistir los datos en products.json
 
 Enviar datos al CalculationService para obtener el valor total
 
-Atributos simulados (JSON):
-id: string
-
-name: string
-
-unit_price: number
-
-quantity: number
-
-valueTotal: number
-
-Métodos principales (rutas HTTP):
-+createProduct()
-
-+getAllProducts()
-
-+getProductById()
-
-+updateProduct()
-
-+callCalculationService()
 
 2. 🟩 CalculationService (Servicio de Cálculo)
 Este microservicio está desarrollado en Python (Flask) y es responsable de calcular el valor total de un producto.
@@ -146,8 +125,6 @@ Recibir unit_price y quantity
 
 Retornar valueTotal = unit_price * quantity
 
-Método principal:
-+calculateTotal(): POST /CalculateValueTotal
 
 ---
 🔄 Relación entre servicios
