@@ -93,3 +93,60 @@ A continuación se listan los atributos de calidad identificados para el sistema
 | **Rendimiento** | Tiempo de respuesta del sistema ante operaciones comunes. | El sistema debe responder a operaciones CRUD en menos de 2 segundos bajo condiciones normales. |
 | **Simplicidad** | Diseño claro, sin componentes innecesarios o sobreingeniería. | El sistema debe usar archivos JSON en lugar de bases de datos complejas para la persistencia, y no usar herramientas adicionales innecesarias. |
 | **Portabilidad** | Capacidad del sistema para ejecutarse en distintos entornos sin cambios. | El sistema debe estar contenerizado con Docker, lo que permite ejecutarlo en cualquier máquina con Docker instalado. |
+
+![89054139-f0d1-4523-bf2b-f9fcf09b73e2](https://github.com/user-attachments/assets/6bd1f6fe-5666-454a-8109-4d39466e11a0)
+
+🧩 Explicación del Diagrama UML
+1. 🟦 ProductoService (Servicio de Productos)
+Este microservicio está implementado en Node.js y se encarga de gestionar los productos registrados por el usuario.
+
+Responsabilidades:
+Crear productos (POST /products)
+
+Consultar todos los productos (GET /products)
+
+Consultar un producto por ID (GET /products/:id)
+
+Actualizar productos (PUT /products/:id)
+
+Persistir los datos en products.json
+
+Enviar datos al CalculationService para obtener el valor total
+
+Atributos simulados (JSON):
+id: string
+
+name: string
+
+unit_price: number
+
+quantity: number
+
+valueTotal: number
+
+Métodos principales (rutas HTTP):
++createProduct()
+
++getAllProducts()
+
++getProductById()
+
++updateProduct()
+
++callCalculationService()
+
+2. 🟩 CalculationService (Servicio de Cálculo)
+Este microservicio está desarrollado en Python (Flask) y es responsable de calcular el valor total de un producto.
+
+Responsabilidad:
+Recibir unit_price y quantity
+
+Retornar valueTotal = unit_price * quantity
+
+Método principal:
++calculateTotal(): POST /CalculateValueTotal
+
+🔄 Relación entre servicios
+ProductoService depende de CalculationService para obtener el campo valueTotal.
+
+La comunicación se realiza mediante peticiones HTTP usando axios.
