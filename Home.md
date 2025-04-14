@@ -146,6 +146,7 @@ Retornar valueTotal = unit_price * quantity
 Método principal:
 +calculateTotal(): POST /CalculateValueTotal
 
+---
 🔄 Relación entre servicios
 ProductoService depende de CalculationService para obtener el campo valueTotal.
 
