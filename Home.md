@@ -94,6 +94,10 @@ A continuación se listan los atributos de calidad identificados para el sistema
 | **Simplicidad** | Diseño claro, sin componentes innecesarios o sobreingeniería. | El sistema debe usar archivos JSON en lugar de bases de datos complejas para la persistencia, y no usar herramientas adicionales innecesarias. |
 | **Portabilidad** | Capacidad del sistema para ejecutarse en distintos entornos sin cambios. | El sistema debe estar contenerizado con Docker, lo que permite ejecutarlo en cualquier máquina con Docker instalado. |
 
+#  Diagrama UML
+
+<img src="https://github.com/user-attachments/assets/6bd1f6fe-5666-454a-8109-4d39466e11a0" alt="Diagrama UML" width="300"/>
+
 ![89054139-f0d1-4523-bf2b-f9fcf09b73e2](https://github.com/user-attachments/assets/6bd1f6fe-5666-454a-8109-4d39466e11a0)
 
 🧩 Explicación del Diagrama UML
