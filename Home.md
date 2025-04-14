@@ -96,9 +96,8 @@ A continuación se listan los atributos de calidad identificados para el sistema
 
 #  Diagrama UML
 
-<img src="https://github.com/user-attachments/assets/6bd1f6fe-5666-454a-8109-4d39466e11a0" alt="Diagrama UML" width="300"/>
+<img src="https://github.com/user-attachments/assets/6bd1f6fe-5666-454a-8109-4d39466e11a0" alt="Diagrama UML" width="400"/>
 
-![89054139-f0d1-4523-bf2b-f9fcf09b73e2](https://github.com/user-attachments/assets/6bd1f6fe-5666-454a-8109-4d39466e11a0)
 
 🧩 Explicación del Diagrama UML
 1. 🟦 ProductoService (Servicio de Productos)
